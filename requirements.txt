@@ -1,0 +1,29 @@
+# PathEase-Edge 依赖
+# ── AI 模型 ──
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.0            # YOLOv8
+timm                        # MiDaS 依赖
+paddlepaddle                # PaddleOCR 后端
+paddleocr>=2.7              # PaddleOCR
+openai-whisper              # Whisper ASR
+
+# ── 视觉 ──
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+
+# ── 音频 / TTS ──
+pyttsx3                     # 离线 TTS
+pyaudio                     # 音频流处理
+
+# ── 网络 ──
+requests>=2.31
+httpx>=0.25                 # 异步 HTTP
+
+# ── LLM ──
+ollama                      # Ollama Python SDK
+
+# ── 工具 ──
+pydantic>=2.0
+python-dotenv

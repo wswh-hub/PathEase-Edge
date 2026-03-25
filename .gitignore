@@ -1,3 +1,12 @@
+# ──────────────── PathEase-Edge 项目专用 ────────────────
+# 模型权重（用 download_models.py 下载，不入库）
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.bin
+
+
+# ──────────────── Python 通用 ────────────────
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
